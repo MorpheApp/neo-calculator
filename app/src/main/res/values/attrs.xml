@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="neoBackground" format="color" />
+    <attr name="neoText" format="color" />
+    <attr name="neoTextSecondary" format="color" />
+    <attr name="neoSurface" format="color" />
+    <attr name="neoSurfaceText" format="color" />
+    <attr name="neoSurfaceTextSecondary" format="color" />
+    <attr name="neoKey" format="color" />
+    <attr name="neoKeyText" format="color" />
+    <attr name="neoOperator" format="color" />
+    <attr name="neoOperatorText" format="color" />
+    <attr name="neoAccent" format="color" />
+    <attr name="neoAccentText" format="color" />
+    <attr name="neoDisplay" format="color" />
+    <attr name="neoDisplayText" format="color" />
+    <attr name="neoDisplayShadow" format="color" />
+    <attr name="neoDisplayFrame" format="color" />
+    <attr name="neoKeyShadow" format="color" />
+</resources>

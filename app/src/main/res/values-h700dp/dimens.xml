@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="display_padding_top">24dp</dimen>
+    <dimen name="display_padding_bottom">21dp</dimen>
+    <dimen name="display_digits_height">70dp</dimen>
+    <dimen name="key_text_size">32dp</dimen>
+    <bool name="second_banner">true</bool>
+</resources>

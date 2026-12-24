@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <app.morphe.neoads.SunburstView
+        android:id="@+id/neoads_sunburst"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/neoads_body"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="-20dp"
+            android:layout_marginTop="84dp"
+            android:background="#000000"
+            android:paddingVertical="7dp"
+            android:rotation="-3">
+
+            <TextView
+                android:id="@+id/neoads_alert"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:maxLines="1"
+                android:tag="blink"
+                android:textColor="#FFEE00"
+                android:textSize="20sp" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="10dp"
+            android:layout_weight="1"
+            android:clipChildren="false">
+
+            <TextView
+                android:id="@+id/neoads_emoji"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:autoSizeMaxTextSize="170dp"
+                android:autoSizeMinTextSize="40dp"
+                android:autoSizeTextType="uniform"
+                android:gravity="center"
+                android:importantForAccessibility="no"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:shadowColor="#FFFFFF"
+                android:shadowRadius="24"
+                android:tag="pulse"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/neoads_badge"
+                android:layout_width="136dp"
+                android:layout_height="136dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/neoads_sticker"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:lineSpacingMultiplier="0.9"
+                android:tag="wiggle"
+                android:textColor="#FFFFFF"
+                android:textSize="17dp" />
+        </FrameLayout>
+
+        <app.morphe.neoads.OutlinedTextView
+            android:id="@+id/neoads_title"
+            android:layout_width="match_parent"
+            android:layout_height="92dp"
+            android:autoSizeMaxTextSize="36dp"
+            android:autoSizeMinTextSize="20dp"
+            android:autoSizeTextType="uniform"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:lineSpacingMultiplier="0.92"
+            android:maxLines="2"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/neoads_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="10dp"
+            android:background="@drawable/neoads_timer_background"
+            android:fontFamily="monospace"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="8dp"
+            android:textColor="#E00000"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingHorizontal="18dp"
+            android:paddingBottom="10dp">
+
+            <include layout="@layout/neoads_action" />
+
+            <TextView
+            android:id="@+id/neoads_legal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:shadowColor="#000000"
+            android:shadowRadius="4"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

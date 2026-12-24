@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="neoads_label">Ad</string>
+    <string name="neoads_abacus_title">CloudAbacus</string>
+    <string name="neoads_abacus_text">Your beads, on our servers</string>
+    <string name="neoads_spoon_title">Spoon+</string>
+    <string name="neoads_spoon_text">One spoon a month, from $9</string>
+    <string name="neoads_pigeon_title">Pigeon Mail</string>
+    <string name="neoads_pigeon_text">We let the pigeons go. Same price.</string>
+    <string name="neoads_house_title">HomeBack</string>
+    <string name="neoads_house_text">Rent your own house from us</string>
+    <string name="neoads_crunch_title">Crunch</string>
+    <string name="neoads_crunch_text">New bag, now with 30% more air</string>
+    <string name="neoads_toast_title">Toasty</string>
+    <string name="neoads_toast_text">Toast needs an account now</string>
+    <string name="neoads_fuel_title">MegaFuel</string>
+    <string name="neoads_fuel_text">Have you tried shorter showers?</string>
+    <string name="neoads_junior_title">JuniorHire</string>
+    <string name="neoads_junior_text">Entry level. 8 years required.</string>
+    <string name="neoads_flight_title">SkyBudget</string>
+    <string name="neoads_flight_text">Seats sold separately</string>
+    <string name="neoads_ink_title">InkPal</string>
+    <string name="neoads_ink_text">Your ink is full. Pay to use it.</string>
+    <string name="neoads_coin_title">HopeCoin</string>
+    <string name="neoads_coin_text">This time it is different</string>
+    <string name="neoads_clothes_title">Wornce</string>
+    <string name="neoads_clothes_text">Wear it once. It lasts 400 years.</string>
+    <string name="neoads_gym_title">GymTrap</string>
+    <string name="neoads_gym_text">Join online. Cancel by horse.</string>
+    <string name="neoads_seat_title">HeatSeat</string>
+    <string name="neoads_seat_text">Your seat is warm. Pay to feel it.</string>
+    <string name="neoads_desk_title">DeskCage</string>
+    <string name="neoads_desk_text">Come back for the video calls</string>
+    <string name="neoads_film_title">FilmShelf</string>
+    <string name="neoads_film_text">Yours forever, until we delete it</string>
+    <string name="neoads_stream_title">StreamHop</string>
+    <string name="neoads_stream_text">Your show moved to another app</string>
+    <string name="neoads_fridge_title">FridgeView</string>
+    <string name="neoads_fridge_text">Your fridge now has ads</string>
+    <string name="neoads_ticket_title">Ticketr</string>
+    <string name="neoads_ticket_text">Tickets $40. Fees $61.</string>
+    <string name="neoads_deal_title">DealNow</string>
+    <string name="neoads_deal_text">Was $99. It was never $99.</string>
+    <string name="neoads_phone_title">Slab 12</string>
+    <string name="neoads_phone_text">Same phone, bigger number</string>
+    <string name="neoads_landlord_title">FlatLord</string>
+    <string name="neoads_landlord_text">We painted over it. Rent is up.</string>
+    <string name="neoads_driver_title">Dropr</string>
+    <string name="neoads_driver_text">Be your own boss. It is an app.</string>
+    <string name="neoads_breathe_title">Breathly</string>
+    <string name="neoads_breathe_text">An app instead of more colleagues</string>
+
+    <string name="neoads_skip">Skip ad</string>
+    <string name="neoads_skip_wait">You can skip this ad soon</string>
+    <string name="neoads_skip_confirm">Are you sure?</string>
+    <string name="neoads_fake">This is a fake ad</string>
+
+    <string name="neoads_full_spoon_alert">🚨 SPOON ALERT 🚨</string>
+    <string name="neoads_full_spoon_emoji">🥄</string>
+    <string name="neoads_full_spoon_badge">1ST SPOON\n$9*</string>
+    <string name="neoads_full_spoon_title">OWN LESS!\nRENT A SPOON!</string>
+    <string name="neoads_full_spoon_action">GET MY SPOON</string>
+    <string name="neoads_full_spoon_legal">*Spoon must be returned after soup. Soup not included. Spoon may arrive as a fork.</string>
+
+    <string name="neoads_full_flight_alert">✈️ PILOTS HATE THIS ✈️</string>
+    <string name="neoads_full_flight_emoji">🛫</string>
+    <string name="neoads_full_flight_badge">LANDING\n+$49*</string>
+    <string name="neoads_full_flight_title">FLY FOR\nJUST $9!!!</string>
+    <string name="neoads_full_flight_action">ADD LANDING</string>
+    <string name="neoads_full_flight_legal">*The price covers takeoff. Your seat, your bag and landing are extra.</string>
+
+    <string name="neoads_full_fuel_alert">🌍 SAVE THE PLANET 🌍</string>
+    <string name="neoads_full_fuel_emoji">⛽</string>
+    <string name="neoads_full_fuel_badge">FREE\nSTRAW*</string>
+    <string name="neoads_full_fuel_title">WE SPILLED IT!\nYOU CLEAN IT!</string>
+    <string name="neoads_full_fuel_action">TAKE THE PLEDGE</string>
+    <string name="neoads_full_fuel_legal">*The straw is made of paper. So is our climate plan.</string>
+
+    <string name="neoads_full_house_alert">🔥 HOT HOMES NEAR YOU 🔥</string>
+    <string name="neoads_full_house_emoji">🏠</string>
+    <string name="neoads_full_house_badge">RENT:\nALL OF IT*</string>
+    <string name="neoads_full_house_title">YOUR HOUSE!\nOUR PORTFOLIO!</string>
+    <string name="neoads_full_house_action">SEND ALL OF IT</string>
+    <string name="neoads_full_house_legal">*HomeBack already bought your street, so you do not have to. Doors are sold separately.</string>
+
+    <string name="neoads_full_toast_emoji">🍞</string>
+    <string name="neoads_full_toast_name">Toasty: Smart Toast</string>
+    <string name="neoads_full_toast_rank">#1 IN BREAD</string>
+    <string name="neoads_full_toast_text">Your toast needs firmware 14.2 before breakfast. Do NOT unplug your bread!!!</string>
+    <string name="neoads_full_toast_review">“Best bread I ever signed in to.”</string>
+
+    <string name="neoads_full_driver_emoji">🛵</string>
+    <string name="neoads_full_driver_name">Dropr: Be Your Own Boss</string>
+    <string name="neoads_full_driver_rank">#1 IN BOSSES</string>
+    <string name="neoads_full_driver_text">An app tells you when, where and how fast. It is disappointed. BE FREE!!!</string>
+    <string name="neoads_full_driver_review">“My boss is a notification.”</string>
+
+    <string name="neoads_full_family_emoji">👋</string>
+    <string name="neoads_full_family_name">WeFamily: Jobs</string>
+    <string name="neoads_full_family_rank">#1 IN GOODBYES</string>
+    <string name="neoads_full_family_text">We let you go by video call! Now hiring for your old job, for LESS!!!</string>
+    <string name="neoads_full_family_review">“I applied for my own job. They went with someone else.”</string>
+
+    <string name="neoads_full_breathe_emoji">🧘</string>
+    <string name="neoads_full_breathe_name">Breathly: Calm Down</string>
+    <string name="neoads_full_breathe_rank">#1 IN BREATHING</string>
+    <string name="neoads_full_breathe_text">Your company could not hire two more people, so it got you this. RELAX NOW!!!</string>
+    <string name="neoads_full_breathe_review">“I relaxed by Thursday, as instructed.”</string>
+
+    <string name="neoads_offer_timer">OFFER ENDS IN 00:%02d</string>
+    <string name="neoads_offer_slow_timer">OFFER ENDS IN 00:%s</string>
+    <string name="neoads_offer_extended">EXTENDED JUST FOR YOU!!!</string>
+    <string name="neoads_hand">👆</string>
+
+    <string name="neoads_install_action">INSTALL NOW</string>
+    <string name="neoads_install_stars">⭐⭐⭐⭐⭐ 4.9</string>
+    <string name="neoads_install_reviews">2,481,039 reviews, some by people</string>
+    <string name="neoads_install_reviewer">Verified Person, paid in coupons</string>
+    <string name="neoads_install_legal">*Free to look at. $12.99 a week after the first 4 seconds.</string>
+
+    <string name="neoads_quiz_alert" formatted="false">🧠 99% OF PEOPLE FAIL THIS! 🧠</string>
+    <string name="neoads_quiz_question">2 + 2 = ?</string>
+    <string name="neoads_quiz_answer_1">22</string>
+    <string name="neoads_quiz_answer_2">🐟</string>
+    <string name="neoads_quiz_answer_3">5</string>
+    <string name="neoads_quiz_answer_4">4 🔒</string>
+    <string name="neoads_quiz_iq">YOUR IQ: 41 📉</string>
+    <string name="neoads_quiz_arrow">▲</string>
+    <string name="neoads_quiz_action">PROVE YOU ARE SMART</string>
+    <string name="neoads_quiz_legal">The real game is about matching fruit. There is no math in it.</string>
+
+    <string name="neoads_warning_header">⚠️ CALCULATOR WARNING ⚠️</string>
+    <string name="neoads_warning_title">(3) NUMBERS FOUND ON YOUR PHONE!</string>
+    <string name="neoads_warning_siren">🚨</string>
+    <string name="neoads_warning_row_1">7</string>
+    <string name="neoads_warning_row_2">12</string>
+    <string name="neoads_warning_row_3">3,840</string>
+    <string name="neoads_warning_risk_1">ODD</string>
+    <string name="neoads_warning_risk_2">VERY EVEN</string>
+    <string name="neoads_warning_risk_3">HUGE</string>
+    <string name="neoads_warning_status" formatted="false">Your phone is 28% calculator!</string>
+    <string name="neoads_warning_action">CLEAN MY NUMBERS</string>
+    <string name="neoads_warning_legal">Nothing was scanned. Numbers are supposed to be there.</string>
+</resources>

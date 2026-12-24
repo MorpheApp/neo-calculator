@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neo calculator</string>
+    <string name="calculator_title">Neo</string>
+    <string name="powered_by_sun">Solar powered</string>
+    <string name="powered_by_ads">Powered by ads</string>
+
+    <string name="key_delete">Delete</string>
+    <string name="key_clear">Clear</string>
+    <string name="key_divide">Divide</string>
+    <string name="key_multiply">Multiply</string>
+    <string name="key_subtract">Subtract</string>
+    <string name="key_add">Add</string>
+    <string name="key_equals">Equals</string>
+    <string name="key_point">Point</string>
+    <string name="key_percent">Percent</string>
+    <string name="key_percent_locked">Percent, locked</string>
+
+    <string name="history_title">History</string>
+    <string name="converter_title">Converter</string>
+    <string name="settings_title">Settings</string>
+
+    <string name="splash_text">Loading your ads</string>
+    <string name="splash_slogan">Every number counts. We count the money.</string>
+
+    <string name="share_result">Share result</string>
+    <string name="tip_title">Your result is ready</string>
+    <string name="tip_text">It took us 0.002 seconds. Would you like to leave a tip?</string>
+    <string name="tip_decline">No tip, and I will think about what I did</string>
+    <string name="tip_thanks">Thank you. This is a fake tip, so nothing was charged.</string>
+
+    <string name="ai_title">Ask AI</string>
+    <string name="ai_answer">Great question! The answer is %s. Would you like that as a poem?</string>
+    <string name="ai_about">about %s</string>
+    <string name="ai_infinity">infinity, give or take</string>
+    <string name="ai_poem">Roses are red,\nviolets are blue,\nthe answer is %s,\nor maybe it is two.</string>
+    <string name="ai_note">AI can make mistakes. The = key cannot.</string>
+    <string name="ai_use_equals">Use = instead</string>
+    <string name="ai_want_poem">Yes, a poem</string>
+    <string name="ai_close">That did not help</string>
+
+    <string name="history_note">History now keeps fewer results, for the same price.</string>
+    <string name="history_empty">No results yet. This space is available.</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <plurals name="history_count">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+
+    <string name="converter_currency">Currency</string>
+    <string name="converter_length">Length</string>
+    <string name="converter_weight">Weight</string>
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+    <string name="converter_amount">Amount</string>
+    <string name="converter_swap">Swap units</string>
+    <string name="converter_converted">Converted</string>
+    <string name="converter_fee">Convenience fee</string>
+    <string name="converter_fee_fee">Fee for adding the fee</string>
+    <string name="converter_total">You get</string>
+    <string name="converter_rate">1 %1$s = %2$s %3$s</string>
+    <string name="converter_rates_date">Rates from %s</string>
+    <string name="converter_app_text">Neo works better in the app. You are in the app.</string>
+    <string name="converter_app_action">Get the app</string>
+    <string name="converter_app_answer">You already have the app. We will keep asking.</string>
+    <string name="unit_meters">Meters</string>
+    <string name="unit_kilometers">Kilometers</string>
+    <string name="unit_feet">Feet</string>
+    <string name="unit_miles">Miles</string>
+    <string name="unit_inches">Inches</string>
+    <string name="unit_kilograms">Kilograms</string>
+    <string name="unit_grams">Grams</string>
+    <string name="unit_pounds">Pounds</string>
+    <string name="unit_ounces">Ounces</string>
+
+    <string name="settings_plus_title">Get Neo+</string>
+    <string name="settings_plus_text">You already have it. Pay to switch it on.</string>
+    <string name="settings_plus_active_title">Neo+ is on</string>
+    <string name="settings_plus_active_text">Nothing was installed. It was here all along.</string>
+    <string name="settings_theme">Theme</string>
+    <string name="option_locked">%s, locked</string>
+    <string name="theme_slate">Slate</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_pink">Pink</string>
+    <string name="theme_backlit">Backlit</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="vibration_light">Light</string>
+    <string name="vibration_medium">Medium</string>
+    <string name="vibration_strong">Strong</string>
+    <string name="vibration_light_full">Light vibration</string>
+    <string name="vibration_medium_full">Medium vibration</string>
+    <string name="vibration_strong_full">Strong vibration</string>
+    <string name="settings_data">Share my data</string>
+    <string name="settings_data_yes">Yes</string>
+    <string name="settings_data_no">No</string>
+    <string name="data_no_title">Sure. We will definitely not share your data.</string>
+    <string name="data_no_text">It is not like you agreed to it on page 14 of our 20 page agreement, which you read in 0.4 seconds.\n\nYou also agreed to give us your shoe size, your second favorite spoon and the right to name your next pet. We went with Invoice. Better luck next time, champ.\n\nThis is a joke. Neo shares nothing, whatever you pick.</string>
+    <string name="data_no_accept">Invoice is a lovely name</string>
+    <string name="data_no_read">I read all 20 pages</string>
+    <string name="data_no_answer">No, you did not. Page 9 was a soup recipe and you never said a word.</string>
+    <string name="locked_title">%s is already installed</string>
+    <string name="locked_theme_text">You can look at it for free. To use it, pick a plan.</string>
+    <string name="locked_vibration_text">Your phone can already do it. To feel it, pick a plan.</string>
+    <string name="offer_one">Only %s</string>
+    <string name="offer_one_price">$4.89 a week</string>
+    <string name="offer_one_text">Unlocks this and nothing else. The rest stays locked, and the ads stay too.</string>
+    <string name="offer_all">Everything</string>
+    <string name="offer_all_price">$4.99 a week</string>
+    <string name="offer_all_text" formatted="false">Unlocks all themes, all vibrations and the % key, and turns off the ads.</string>
+    <string name="locked_decline">Keep the free one</string>
+    <string name="locked_failed_text">We tried it three times and blamed your bank. %s stays locked. This is a fake shop, so nothing was charged.</string>
+    <string name="locked_failed_close">Back to the free one</string>
+    <string name="settings_menu_title">Annoyance menu</string>
+    <string name="settings_menu_text">Show any popup now</string>
+    <string name="settings_delete_title">Delete my account</string>
+    <string name="settings_delete_text">Send us a fax between 10:00 and 10:15</string>
+    <string name="settings_version">Version %s</string>
+    <string name="settings_team">Made with love by a team of 40, now 3</string>
+    <string name="back">Back</string>
+
+    <string name="menu_fullscreen_ad">Fullscreen ad</string>
+    <string name="menu_splash">Splash screen</string>
+    <string name="menu_privacy">Privacy popup</string>
+    <string name="menu_data">Data sharing</string>
+    <string name="menu_streak">Streak reminder</string>
+    <string name="menu_plus">Neo+ popup</string>
+    <string name="menu_theme">Locked theme</string>
+    <string name="menu_vibration">Locked vibration</string>
+    <string name="menu_ai">AI answer</string>
+    <string name="menu_tip">Tip screen</string>
+    <string name="menu_modified">Modified app warning</string>
+    <string name="menu_rating">Rating popup</string>
+    <string name="menu_update">Update dialog</string>
+
+    <string name="privacy_title">We and our 1,482 partners value your privacy</string>
+    <string name="privacy_text">That is why we would like to have it.</string>
+    <string name="privacy_accept">Accept all</string>
+    <string name="privacy_reject">Reject, one partner at a time</string>
+    <string name="privacy_partner_title">Partner %1$s of 1,482</string>
+    <string name="privacy_partner_text">%s would like to know you better.</string>
+    <string name="privacy_partner_reject">Reject this one</string>
+    <string name="privacy_reject_rest">Fine, reject the other %s</string>
+    <string-array name="privacy_partners">
+        <item>A weather app</item>
+        <item>A flashlight</item>
+        <item>Your fridge</item>
+        <item>A company that sells lists of companies</item>
+        <item>A toaster you looked at once</item>
+        <item>Someone called Data Steve</item>
+    </string-array>
+
+    <string name="streak_title">Your 3 day streak ends tonight</string>
+    <string name="streak_text">You have divided something three days in a row. The number 7 is counting on you.</string>
+    <string name="streak_dismiss">I have a life</string>
+    <string name="streak_accept">Do a sum</string>
+
+    <string name="modified_title">You changed this app</string>
+    <string name="modified_text">It now does what you want instead of what we want. The signature does not match the original, so we can no longer protect you from seeing fewer ads.</string>
+    <string name="modified_continue">Continue anyway</string>
+
+    <string name="rating_title">Enjoying Neo?</string>
+    <string name="rating_text">Five stars go to the store. Anything less goes to an inbox nobody reads.</string>
+    <string name="rating_later">Ask 9 more times</string>
+    <string name="rating_send">Rate</string>
+    <string name="rating_thanks_high">Thank you. We would tell the store, but Neo is not in one.</string>
+    <string name="rating_thanks_low">Thank you. Nobody will read it.</string>
+    <plurals name="rating_stars">
+        <item quantity="one">%d star</item>
+        <item quantity="other">%d stars</item>
+    </plurals>
+
+    <string name="update_title">Update required</string>
+    <string name="update_text">We moved the buttons, removed the feature you liked and fixed the bugs we added last time. You cannot calculate anything until you update.</string>
+    <string name="update_real_text">This time it is real. Version %1$s is out and you have %2$s. Update the app, or patch this popup out.</string>
+    <string name="update_close">Close app</string>
+    <string name="update_now">Update</string>
+
+    <string name="promo_tag" formatted="false">Neo+\n−93%</string>
+    <string name="promo_title">Off a price we made up</string>
+    <string name="promo_ends">Ends in %s</string>
+    <string name="promo_extended">Extended just for you: %s</string>
+    <string name="promo_button">GET IT</string>
+    <string name="neo_plus_title">The % key is already installed</string>
+    <string name="neo_plus_text">You can see it. You can press it. For $4.99 a week it will also work.</string>
+    <string name="neo_plus_buy">Switch on my % key</string>
+    <string name="neo_plus_decline">No thanks, I enjoy doing percentages by hand</string>
+    <string name="neo_plus_failed_title">Your payment did not go through</string>
+    <string name="neo_plus_failed_text">We tried it three times and blamed your bank. The % key will stay where it is, looking at you.</string>
+    <string name="neo_plus_failed_note">This is a fake shop. Nothing was charged.</string>
+    <string name="neo_plus_failed_close">Back to the free keys</string>
+
+    <string name="close">Close</string>
+    <string name="fake_shop">This is a fake shop, so nothing was charged.</string>
+
+    <string name="fact_button">Is this real?</string>
+    <string name="fact_title">Yes, this is real</string>
+    <string name="fact_text">Neo made up the joke. It did not make up the idea.</string>
+    <string name="fee_fact">Since May 2025, US sellers of event tickets and short stays must show the total price with required fees up front. They are told to avoid vague names like “convenience fee”.</string>
+
+    <string name="slow_title">Your calculator is two years old</string>
+    <string name="slow_text">We slowed down the 8 key to protect your battery. The new calculator has a fast 8.</string>
+    <string name="slow_wait">Wait for the 8</string>
+    <string name="slow_buy">Buy a new one</string>
+    <string name="slow_answer">There is no new one yet. Please enjoy the wait.</string>
+    <string name="slow_fact">A phone maker agreed to pay US states $113 million over updates that slowed down phones with weak batteries.</string>
+
+    <string name="region_title">7 is not available in your country</string>
+    <string name="region_text">Another calculator owns the rights to it here.</string>
+    <string name="region_wait">Tell me when it is</string>
+    <string name="region_replace">Use 6.99</string>
+
+    <string name="permission_title">Allow Neo to use your location, contacts and microphone?</string>
+    <string name="permission_text">Neo needs all of this to add two numbers.</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_later">Do not allow, and ask me again in 4 seconds</string>
+    <string name="permission_stop">Do not allow, and stop counting</string>
+    <string name="permission_granted">Neo never uses these. You can take them back in Android settings.</string>
+    <string name="permission_refused">Good choice. Neo can add without them.</string>
+
+    <string name="offline_title">%s needs the internet</string>
+    <string name="offline_text">Our servers are down, so your calculator is too. The math is on your phone. The permission to do it is not.</string>
+    <string name="no_connection_title">You are offline</string>
+    <string name="no_connection_text">%s needs the internet. Your phone could work this out alone, but then we would not know about it.</string>
+    <string name="offline_fingers">Use my fingers</string>
+    <string name="offline_retry">Try again</string>
+
+    <string name="bet_title">Will %1$s be over %2$s?</string>
+    <string name="bet_text">Make your prediction before we show the result. This is not gambling. We call it a market.</string>
+    <string name="bet_yes">Yes 97¢</string>
+    <string name="bet_no">No 3¢</string>
+    <string name="bet_skip">Just show the result</string>
+    <string name="bet_result_title">The answer was yes</string>
+    <string name="bet_result_text">Whatever you picked, the fee was 5¢. The house would like to thank the house. This is a fake market, so nothing was charged.</string>
+    <string name="bet_fact" formatted="false">A study of 2.4 million prediction market users found that about 69% lost money. The top 1% of winners took 76.5% of the profits.</string>
+
+    <string name="ownership_title">You bought the number %s</string>
+    <string name="ownership_text">To be exact, you bought permission to look at it. If our deal with the number ends, it will leave your history.</string>
+    <string name="ownership_look">One last look</string>
+    <string name="ownership_buy">Buy it again</string>
+    <string name="ownership_fact">Buying a digital film or game often only buys a licence. Since 2025, sellers in California have to say so.</string>
+
+    <string name="outlet_title">Welcome to the result outlet</string>
+    <string name="outlet_text">Big numbers, small prices.</string>
+    <string name="outlet_note">These numbers were made for the outlet. Nobody ever paid $99.</string>
+    <string name="outlet_leave">Leave</string>
+    <string name="outlet_fact">Many outlet shops mostly sell a separate, lower quality line made only for the outlet.</string>
+
+    <string name="free_title">There is a free version</string>
+    <string name="free_text">We are required to tell you that. We are not required to tell you where.</string>
+    <string name="free_paid">Continue to the paid version</string>
+    <string name="free_wanted">I would like the free one, please</string>
+    <string name="free_found_title">You found Neo Free</string>
+    <string name="free_found_text">It can add. Subtracting counts as a complex financial situation and needs Neo+.</string>
+    <string name="free_add">Just add</string>
+    <string name="free_see_plus">See Neo+</string>
+    <string name="free_fact">A tax software company agreed to pay $141 million after US states found it steered people on low incomes away from filing for free.</string>
+
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="settings_notifications_text">All of them</string>
+    <string-array name="notification_types">
+        <item>Promotions</item>
+        <item>Promotions about promotions</item>
+        <item>Reminders to turn on notifications</item>
+        <item>What strangers are calculating</item>
+        <item>Streaks, badges and guilt</item>
+        <item>Things that matter</item>
+    </string-array>
+    <string name="notifications_on_again">Turned back on for your convenience.</string>
+    <string name="notifications_off_again">Turned off again. You would not like it.</string>
+
+    <string name="settings_plans_title">Neo+ plans</string>
+    <string name="settings_plans_text">Prices may change while you look</string>
+    <string name="plan_basic">Basic</string>
+    <string name="plan_basic_text">Everything you have now, but paid.</string>
+    <string name="plan_standard">Standard</string>
+    <string name="plan_standard_text" formatted="false">Adds the % key. The ads use fewer words.</string>
+    <string name="plan_premium">Premium</string>
+    <string name="plan_premium_text">Adds the pink theme. The ads are in high definition.</string>
+    <string name="plan_family">Family</string>
+    <string name="plan_family_text">For families of one who live at the same address, in the same chair.</string>
+    <string name="plan_popular">Most popular with us</string>
+    <string name="plan_price">$%s a month</string>
+    <string name="plans_note">Prices may change while you look at them.</string>
+    <string name="small_print">Small print</string>
+    <string name="small_print_title">You found the small print</string>
+    <string name="small_print_text">Every plan is a yearly plan that looks monthly. Leaving early costs half of the months you have left. Nobody has ever tapped this icon, so please act surprised later.</string>
+    <string name="small_print_close">Act surprised</string>
+    <string name="plans_raised">Prices went up because you showed interest.</string>
+
+    <string name="settings_cancel_title">Cancel Neo+</string>
+    <string name="settings_cancel_text">Only 9 easy steps</string>
+    <string name="cancel_stay">Stay</string>
+    <string name="cancel_start_title">Leaving Neo+? Step 1 of 9</string>
+    <string name="cancel_start_text" formatted="false">We told the % key. It thinks this is its fault.</string>
+    <string name="cancel_next">Go to step 2</string>
+    <string name="cancel_reason_title">Why are you leaving? Step 2 of 9</string>
+    <string name="cancel_reason_text">Please pick the true reason.</string>
+    <string name="cancel_accident">I pressed this by accident</string>
+    <string name="cancel_love">I love Neo+ too much</string>
+    <string name="cancel_forced">Someone is making me do this</string>
+    <string name="cancel_fee_title">Leaving is a paid feature. Step 3 of 9</string>
+    <string name="cancel_fee_text">You have the yearly plan, paid monthly. We explained this behind a tiny grey icon on the plans screen. You looked right at it.</string>
+    <string name="cancel_fee_price">Neo+, a month</string>
+    <string name="cancel_fee_months">Months you will not use</string>
+    <string name="cancel_fee_months_value">× %d</string>
+    <string name="cancel_fee_half">We only take half</string>
+    <string name="cancel_fee_half_value">÷ 2</string>
+    <string name="cancel_fee_total">To stop paying us</string>
+    <string name="cancel_fee_pay">Pay to stop paying</string>
+    <string name="cancel_fee_fact">US regulators said a software company hid its fee for cancelling early behind fine print and tiny icons. The fee was half of the payments that were left. In 2026 it agreed to a $150 million settlement, and denied doing anything wrong.</string>
+    <string name="cancel_fee_failed_text">So you have not left. Welcome back! This is a fake shop, so nothing was charged.</string>
+    <string name="cancel_fee_failed_next">Go to step 4</string>
+    <string name="cancel_call_title">Almost done. Step 4 of 9</string>
+    <string name="cancel_call_text">To continue, please call us. The line is open on February 30.</string>
+    <string name="cancel_save_date">Save the date</string>
+    <string name="cancel_no_date">Your calendar could not find February 30. We are sorry to keep you.</string>
+    <string name="cancel_fact">A US regulator said one shop made people go through 4 pages, 6 clicks and 15 options to cancel. The process was named after a very long Greek poem.</string>
+
+    <string name="settings_support_title">Support</string>
+    <string name="settings_support_text">Talk to Neil</string>
+    <string name="support_neil">Talk to Neil</string>
+    <string name="support_other_neil">Talk to the other Neil</string>
+    <string-array name="support_start">
+        <item>Hi, I am Neil, your personal assistant. How can I help?</item>
+        <item>&gt; The 8 key is slow.</item>
+        <item>I understand that you love the 8 key. Is that right?</item>
+        <item>&gt; No. I want to talk to a person.</item>
+        <item>Of course. Connecting you to a person.</item>
+        <item>Hi, I am Neil, a person.</item>
+    </string-array>
+    <string-array name="support_queue">
+        <item>&gt; Are you the same Neil?</item>
+        <item>You are number 4,812 in the queue. I am number 4,811.</item>
+    </string-array>
+    <string-array name="support_stars">
+        <item>&gt; Please help me.</item>
+        <item>I am glad I could help! How many stars do I get?</item>
+    </string-array>
+    <string-array name="support_closed">
+        <item>&gt; None.</item>
+        <item>Thank you for the five stars. This chat is now closed because you seem happy.</item>
+    </string-array>
+
+    <string name="menu_permission">Permission request</string>
+    <string name="menu_slow">Slow 8 key</string>
+    <string name="menu_region">Region lock</string>
+    <string name="menu_offline">Online check</string>
+    <string name="menu_no_connection">No internet</string>
+    <string name="menu_bet">Bet on the result</string>
+    <string name="menu_ownership">You do not own this</string>
+    <string name="menu_outlet">Result outlet</string>
+    <string name="menu_free">Free version</string>
+    <string name="menu_cancel">Cancel Neo+</string>
+    <string name="menu_cancel_fee">Cancellation fee</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neoads_spoon_background">#FF1744</color>
+    <color name="neoads_spoon_rays">#FFD600</color>
+    <color name="neoads_flight_background">#00B0FF</color>
+    <color name="neoads_flight_rays">#FF4FD8</color>
+    <color name="neoads_fuel_background">#00C853</color>
+    <color name="neoads_fuel_rays">#FFEA00</color>
+    <color name="neoads_house_background">#7C1FFF</color>
+    <color name="neoads_house_rays">#FF9100</color>
+    <color name="neoads_install_background">#6200EA</color>
+    <color name="neoads_install_rays">#00E5FF</color>
+    <color name="neoads_quiz_background">#1A237E</color>
+    <color name="neoads_quiz_rays">#3949FF</color>
+</resources>

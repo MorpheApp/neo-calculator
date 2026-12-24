@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="18dp"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/cancel_accident"
+        style="@style/PopupAction.Primary"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="6dp"
+        android:text="@string/cancel_accident" />
+
+    <Button
+        android:id="@+id/cancel_love"
+        style="@style/PopupAction.Primary"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="6dp"
+        android:text="@string/cancel_love" />
+
+    <Button
+        android:id="@+id/cancel_forced"
+        style="@style/PopupAction.Primary"
+        android:layout_width="match_parent"
+        android:layout_marginBottom="6dp"
+        android:text="@string/cancel_forced" />
+</LinearLayout>

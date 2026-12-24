@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Row"
+    android:background="?android:attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/annoyance_name"
+        style="@style/CardTitle"
+        android:layout_width="0dp"
+        android:layout_weight="1" />
+
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_play_arrow"
+        android:tint="?attr/neoSurfaceText" />
+</LinearLayout>

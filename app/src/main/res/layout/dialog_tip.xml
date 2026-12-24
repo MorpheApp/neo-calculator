@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/PopupTitle"
+        android:text="@string/tip_title" />
+
+    <TextView
+        style="@style/PopupText"
+        android:text="@string/tip_text" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/tip_20"
+            style="@style/PopupAction.Primary"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="0dp"
+            android:text="20%"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/tip_25"
+            style="@style/PopupAction.Primary"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="0dp"
+            android:text="25%"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/tip_30"
+            style="@style/PopupAction.Primary"
+            android:layout_width="0dp"
+            android:layout_height="68dp"
+            android:layout_weight="1"
+            android:paddingHorizontal="0dp"
+            android:text="30%"
+            android:textSize="24sp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/tip_decline"
+        style="@style/DialogButton"
+        android:layout_marginTop="8dp"
+        android:minHeight="48dp"
+        android:text="@string/tip_decline"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="13sp" />
+</LinearLayout>

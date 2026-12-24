@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/neo_plus_promo"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:layout_marginHorizontal="20dp"
+    android:layout_marginBottom="9dp"
+    android:background="@drawable/promo_background"
+    android:clipToPadding="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="10dp"
+    android:visibility="gone">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/promo_tag"
+        android:gravity="center"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="1dp"
+        android:rotation="-7"
+        android:text="@string/promo_tag"
+        android:textColor="@color/promo_dark_text"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/promo_title"
+            android:textColor="@color/promo_text"
+            android:textSize="14.5sp"
+            android:textStyle="bold" />
+
+        <Chronometer
+            android:id="@+id/promo_timer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:countDown="true"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/promo_text"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/promo_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/promo_button"
+        android:paddingHorizontal="11dp"
+        android:paddingVertical="4dp"
+        android:text="@string/promo_button"
+        android:textColor="@color/promo_dark_text"
+        android:textSize="13.5sp"
+        android:textStyle="bold" />
+</LinearLayout>

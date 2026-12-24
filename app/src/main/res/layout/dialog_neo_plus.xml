@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginBottom="10dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_lock"
+        android:tint="?attr/neoAccent" />
+
+    <TextView
+        android:id="@+id/neo_plus_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="@string/neo_plus_title"
+        android:textColor="?attr/neoSurfaceText"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/neo_plus_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/neo_plus_text"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/neo_plus_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/neo_plus_failed_note"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/neo_plus_buy"
+        style="@style/DialogButton"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/button_accent"
+        android:minHeight="58dp"
+        android:text="@string/neo_plus_buy"
+        android:textColor="?attr/neoAccentText"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/neo_plus_decline"
+        style="@style/DialogButton"
+        android:layout_marginTop="6dp"
+        android:minHeight="48dp"
+        android:text="@string/neo_plus_decline"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="13sp" />
+</LinearLayout>

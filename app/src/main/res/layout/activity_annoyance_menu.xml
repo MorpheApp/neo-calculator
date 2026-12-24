@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/top_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/annoyances"
+            style="@style/Card"
+            android:layout_marginHorizontal="18dp"
+            android:divider="@drawable/row_divider"
+            android:paddingVertical="4dp"
+            android:showDividers="middle" />
+    </ScrollView>
+</LinearLayout>

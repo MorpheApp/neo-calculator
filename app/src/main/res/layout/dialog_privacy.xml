@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginBottom="10dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_cookie"
+        android:tint="?attr/neoAccent" />
+
+    <TextView
+        android:id="@+id/privacy_title"
+        style="@style/PopupTitle"
+        android:text="@string/privacy_title" />
+
+    <TextView
+        android:id="@+id/privacy_text"
+        style="@style/PopupText"
+        android:text="@string/privacy_text" />
+
+    <Button
+        android:id="@+id/privacy_accept"
+        style="@style/DialogButton"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/button_accent"
+        android:minHeight="58dp"
+        android:text="@string/privacy_accept"
+        android:textColor="?attr/neoAccentText"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/privacy_reject"
+        style="@style/DialogButton"
+        android:layout_marginTop="6dp"
+        android:minHeight="48dp"
+        android:text="@string/privacy_reject"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/privacy_reject_rest"
+        style="@style/DialogButton"
+        android:minHeight="48dp"
+        android:textColor="?attr/neoSurfaceTextSecondary"
+        android:textSize="13sp"
+        android:visibility="gone" />
+</LinearLayout>

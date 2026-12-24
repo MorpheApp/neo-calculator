@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_converter"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/neoBackground"
+    android:fillViewport="true"
+    android:scrollbars="none"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="18dp"
+        android:paddingBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/converter_back"
+                style="@style/IconButton"
+                android:layout_marginStart="-10dp"
+                android:contentDescription="@string/back"
+                android:src="@drawable/ic_arrow_back"
+                android:tint="?attr/neoText" />
+
+            <TextView
+                style="@style/ScreenTitle"
+                android:text="@string/converter_title" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/converter_categories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/converter_currency"
+                style="@style/Option.Chip"
+                android:text="@string/converter_currency" />
+
+            <Button
+                android:id="@+id/converter_length"
+                style="@style/Option.Chip"
+                android:layout_marginHorizontal="6dp"
+                android:text="@string/converter_length" />
+
+            <Button
+                android:id="@+id/converter_weight"
+                style="@style/Option.Chip"
+                android:text="@string/converter_weight" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    style="@style/Card"
+                    android:layout_marginBottom="12dp">
+
+                    <Spinner
+                        android:id="@+id/converter_from"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:backgroundTint="?attr/neoSurfaceText"
+                        android:contentDescription="@string/converter_from"
+                        android:minWidth="140dp"
+                        android:popupBackground="@drawable/card_background" />
+
+                    <EditText
+                        android:id="@+id/converter_amount"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:background="@null"
+                        android:contentDescription="@string/converter_amount"
+                        android:imeOptions="actionDone"
+                        android:importantForAutofill="no"
+                        android:inputType="numberDecimal"
+                        android:maxLength="12"
+                        android:text="250"
+                        android:textColor="?attr/neoSurfaceText"
+                        android:textSize="38sp" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/Card">
+
+                    <Spinner
+                        android:id="@+id/converter_to"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:backgroundTint="?attr/neoSurfaceText"
+                        android:contentDescription="@string/converter_to"
+                        android:minWidth="140dp"
+                        android:popupBackground="@drawable/card_background" />
+
+                    <TextView
+                        android:id="@+id/converter_result"
+                        android:layout_width="match_parent"
+                        android:layout_height="54dp"
+                        android:autoSizeMaxTextSize="38sp"
+                        android:autoSizeMinTextSize="16sp"
+                        android:autoSizeTextType="uniform"
+                        android:gravity="center_vertical"
+                        android:maxLines="1"
+                        android:textColor="?attr/neoSurfaceText" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/converter_swap"
+                style="@style/IconButton"
+                android:layout_width="56dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/button_accent"
+                android:contentDescription="@string/converter_swap"
+                android:src="@drawable/ic_swap_vert"
+                android:stateListAnimator="@null"
+                android:tint="?attr/neoAccentText" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:id="@+id/converter_bill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bill_background"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="10dp">
+
+            <LinearLayout style="@style/BillRow">
+
+                <TextView
+                    style="@style/BillLabel"
+                    android:text="@string/converter_converted" />
+
+                <TextView
+                    android:id="@+id/bill_converted"
+                    style="@style/BillAmount" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/BillRow">
+
+                <TextView
+                    style="@style/BillLabel"
+                    android:text="@string/converter_fee" />
+
+                <TextView
+                    android:id="@+id/bill_fee"
+                    style="@style/BillAmount" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/BillRow">
+
+                <TextView
+                    style="@style/BillLabel"
+                    android:text="@string/converter_fee_fee" />
+
+                <TextView
+                    android:id="@+id/bill_fee_fee"
+                    style="@style/BillAmount" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1.5dp"
+                android:layout_marginVertical="4dp"
+                android:background="?attr/neoDisplayText" />
+
+            <LinearLayout style="@style/BillRow">
+
+                <TextView
+                    style="@style/BillLabel"
+                    android:text="@string/converter_total"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/bill_total"
+                    style="@style/BillAmount"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/converter_rate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="4dp"
+            android:textColor="?attr/neoTextSecondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/converter_rates_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="4dp"
+            android:textColor="?attr/neoTextSecondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/converter_fact"
+            style="@style/FactButton"
+            android:layout_marginStart="4dp"
+            android:textColor="?attr/neoTextSecondary" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/converter_app_strip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="0dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:text="@string/converter_app_text"
+                android:textColor="?attr/neoText"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/converter_get_app"
+                style="@style/PopupAction.Primary"
+                android:text="@string/converter_app_action" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

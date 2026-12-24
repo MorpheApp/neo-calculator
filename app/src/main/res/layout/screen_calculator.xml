@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_calculator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:baselineAligned="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="22dp"
+        android:paddingEnd="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/calculator_title"
+            android:textColor="?attr/neoText"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/power_source"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="9dp"
+            android:layout_weight="1"
+            android:text="@string/powered_by_sun"
+            android:textColor="?attr/neoTextSecondary"
+            android:textSize="14sp" />
+
+        <ImageButton
+            android:id="@+id/share"
+            style="@style/IconButton"
+            android:contentDescription="@string/share_result"
+            android:src="@drawable/ic_share"
+            android:tint="?attr/neoText" />
+
+        <ImageButton
+            android:id="@+id/settings_button"
+            style="@style/IconButton"
+            android:contentDescription="@string/settings_title"
+            android:src="@drawable/ic_settings"
+            android:tint="?attr/neoText" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginHorizontal="20dp">
+
+        <ImageView
+            android:id="@+id/solar_cell"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:src="@drawable/solar_cell" />
+
+        <app.morphe.neoads.NeoBannerView
+            android:id="@+id/banner"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="13dp"
+        android:layout_marginVertical="9dp"
+        android:layout_weight="2"
+        android:layoutDirection="ltr">
+
+        <app.morphe.neocalculator.calculator.DisplayPanel
+            android:id="@+id/display_panel"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingHorizontal="23dp"
+            android:paddingTop="@dimen/display_padding_top"
+            android:paddingBottom="@dimen/display_padding_bottom">
+
+            <LinearLayout
+                android:id="@+id/display_top"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/expression"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="47dp"
+                    android:layout_weight="1"
+                    android:ellipsize="start"
+                    android:minHeight="38dp"
+                    android:singleLine="true"
+                    android:textColor="?attr/neoDisplayText"
+                    android:textSize="25sp" />
+
+                <ImageButton
+                    android:id="@+id/ai_button"
+                    style="@style/IconButton"
+                    android:layout_marginTop="-8dp"
+                    android:layout_marginEnd="36dp"
+                    android:contentDescription="@string/ai_title"
+                    android:src="@drawable/ic_auto_awesome"
+                    android:tint="?attr/neoDisplayText"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <app.morphe.neocalculator.calculator.SegmentDisplay
+                android:id="@+id/display"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/display_digits_height"
+                android:text="0"
+                android:textColor="?attr/neoDisplayText" />
+        </app.morphe.neocalculator.calculator.DisplayPanel>
+
+        <ImageButton
+            android:id="@+id/history_button"
+            style="@style/IconButton"
+            android:background="@drawable/history_button_background"
+            android:contentDescription="@string/history_title"
+            android:src="@drawable/ic_history"
+            android:tint="?attr/neoOperatorText" />
+
+        <ImageButton
+            android:id="@+id/converter_button"
+            style="@style/IconButton"
+            android:layout_gravity="end"
+            android:background="@drawable/converter_button_background"
+            android:contentDescription="@string/converter_title"
+            android:src="@drawable/ic_swap_horiz"
+            android:tint="?attr/neoOperatorText" />
+    </FrameLayout>
+
+    <include layout="@layout/neo_plus_promo" />
+
+    <GridLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="15.5dp"
+        android:layout_marginBottom="10dp"
+        android:layout_weight="3"
+        android:columnCount="5">
+
+            <Button
+                android:id="@+id/key_7"
+                style="@style/Key"
+                android:tag="7"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/key_8"
+                style="@style/Key"
+                android:tag="8"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/key_9"
+                style="@style/Key"
+                android:tag="9"
+                android:text="9" />
+
+            <ImageButton
+                android:id="@+id/key_delete"
+                style="@style/Key.Accent"
+                android:contentDescription="@string/key_delete"
+                android:scaleType="center"
+                android:src="@drawable/ic_backspace"
+                android:tag="⌫"
+                android:tint="?attr/neoAccentText" />
+
+            <Button
+                android:id="@+id/key_clear"
+                style="@style/Key.Accent"
+                android:contentDescription="@string/key_clear"
+                android:tag="C"
+                android:text="C" />
+
+            <Button
+                android:id="@+id/key_4"
+                style="@style/Key"
+                android:tag="4"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/key_5"
+                style="@style/Key"
+                android:tag="5"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/key_6"
+                style="@style/Key"
+                android:tag="6"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/key_multiply"
+                style="@style/Key.Operator"
+                android:contentDescription="@string/key_multiply"
+                android:tag="×"
+                android:text="×" />
+
+            <Button
+                android:id="@+id/key_divide"
+                style="@style/Key.Operator"
+                android:contentDescription="@string/key_divide"
+                android:tag="÷"
+                android:text="÷" />
+
+            <Button
+                android:id="@+id/key_1"
+                style="@style/Key"
+                android:tag="1"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/key_2"
+                style="@style/Key"
+                android:tag="2"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/key_3"
+                style="@style/Key"
+                android:tag="3"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/key_add"
+                style="@style/Key.Operator"
+                android:contentDescription="@string/key_add"
+                android:tag="+"
+                android:text="+" />
+
+            <Button
+                android:id="@+id/key_subtract"
+                style="@style/Key.Operator"
+                android:contentDescription="@string/key_subtract"
+                android:tag="−"
+                android:text="−" />
+
+            <Button
+                android:id="@+id/key_0"
+                style="@style/Key"
+                android:tag="0"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/key_point"
+                style="@style/Key"
+                android:contentDescription="@string/key_point"
+                android:tag="."
+                android:text="." />
+
+            <FrameLayout
+                style="@style/Key"
+                android:background="@null"
+                android:paddingBottom="0dp">
+
+                <Button
+                    android:id="@+id/key_percent"
+                    style="@style/Key"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="0dp"
+                    android:layout_marginRight="0dp"
+                    android:layout_marginBottom="0dp"
+                    android:contentDescription="@string/key_percent"
+                    android:tag="%"
+                    android:text="%" />
+
+                <ImageView
+                    android:id="@+id/percent_lock"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="5dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_lock"
+                    android:tint="?attr/neoKeyText" />
+            </FrameLayout>
+
+            <Button
+                android:id="@+id/key_equals"
+                style="@style/Key.Operator"
+                android:layout_columnSpan="2"
+                android:layout_columnWeight="2"
+                android:contentDescription="@string/key_equals"
+                android:tag="="
+                android:text="=" />
+    </GridLayout>
+
+    <app.morphe.neoads.NeoBannerView
+        android:id="@+id/second_banner"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginBottom="6dp" />
+</LinearLayout>

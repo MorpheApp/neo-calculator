@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Neo" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">@font/saira</item>
+        <item name="android:windowBackground">?attr/neoBackground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="s">@drawable/splash_icon</item>
+        <item name="android:colorAccent">?attr/neoAccent</item>
+        <item name="android:textColorPrimary">?attr/neoText</item>
+        <item name="android:textColorSecondary">?attr/neoTextSecondary</item>
+    </style>
+
+    <style name="Theme.Neo.Slate">
+        <item name="neoBackground">@color/slate_background</item>
+        <item name="neoText">@color/slate_text</item>
+        <item name="neoTextSecondary">@color/slate_text_secondary</item>
+        <item name="neoSurface">@color/slate_surface</item>
+        <item name="neoSurfaceText">@color/slate_surface_text</item>
+        <item name="neoSurfaceTextSecondary">@color/slate_surface_text_secondary</item>
+        <item name="neoKey">@color/slate_key</item>
+        <item name="neoKeyText">@color/slate_key_text</item>
+        <item name="neoOperator">@color/slate_operator</item>
+        <item name="neoOperatorText">@color/slate_operator_text</item>
+        <item name="neoAccent">@color/slate_accent</item>
+        <item name="neoAccentText">@color/slate_accent_text</item>
+        <item name="neoDisplay">@color/slate_display</item>
+        <item name="neoDisplayText">@color/slate_display_text</item>
+        <item name="neoDisplayShadow">@color/slate_display_shadow</item>
+        <item name="neoDisplayFrame">@color/slate_display_frame</item>
+        <item name="neoKeyShadow">@color/slate_key_shadow</item>
+    </style>
+
+    <style name="Theme.Neo.Dark">
+        <item name="neoBackground">@color/dark_background</item>
+        <item name="neoText">@color/dark_text</item>
+        <item name="neoTextSecondary">@color/dark_text_secondary</item>
+        <item name="neoSurface">@color/dark_surface</item>
+        <item name="neoSurfaceText">@color/dark_surface_text</item>
+        <item name="neoSurfaceTextSecondary">@color/dark_surface_text_secondary</item>
+        <item name="neoKey">@color/dark_key</item>
+        <item name="neoKeyText">@color/dark_key_text</item>
+        <item name="neoOperator">@color/dark_operator</item>
+        <item name="neoOperatorText">@color/dark_operator_text</item>
+        <item name="neoAccent">@color/dark_accent</item>
+        <item name="neoAccentText">@color/dark_accent_text</item>
+        <item name="neoDisplay">@color/dark_display</item>
+        <item name="neoDisplayText">@color/dark_display_text</item>
+        <item name="neoDisplayShadow">@color/dark_display_shadow</item>
+        <item name="neoDisplayFrame">@color/dark_display_frame</item>
+        <item name="neoKeyShadow">@color/dark_key_shadow</item>
+    </style>
+
+    <style name="Theme.Neo.Pink">
+        <item name="neoBackground">@color/pink_background</item>
+        <item name="neoText">@color/pink_text</item>
+        <item name="neoTextSecondary">@color/pink_text_secondary</item>
+        <item name="neoSurface">@color/pink_surface</item>
+        <item name="neoSurfaceText">@color/pink_surface_text</item>
+        <item name="neoSurfaceTextSecondary">@color/pink_surface_text_secondary</item>
+        <item name="neoKey">@color/pink_key</item>
+        <item name="neoKeyText">@color/pink_key_text</item>
+        <item name="neoOperator">@color/pink_operator</item>
+        <item name="neoOperatorText">@color/pink_operator_text</item>
+        <item name="neoAccent">@color/pink_accent</item>
+        <item name="neoAccentText">@color/pink_accent_text</item>
+        <item name="neoDisplay">@color/pink_display</item>
+        <item name="neoDisplayText">@color/pink_display_text</item>
+        <item name="neoDisplayShadow">@color/pink_display_shadow</item>
+        <item name="neoDisplayFrame">@color/pink_display_frame</item>
+        <item name="neoKeyShadow">@color/pink_key_shadow</item>
+    </style>
+
+    <style name="Theme.Neo.Backlit">
+        <item name="neoBackground">@color/backlit_background</item>
+        <item name="neoText">@color/backlit_text</item>
+        <item name="neoTextSecondary">@color/backlit_text_secondary</item>
+        <item name="neoSurface">@color/backlit_surface</item>
+        <item name="neoSurfaceText">@color/backlit_surface_text</item>
+        <item name="neoSurfaceTextSecondary">@color/backlit_surface_text_secondary</item>
+        <item name="neoKey">@color/backlit_key</item>
+        <item name="neoKeyText">@color/backlit_key_text</item>
+        <item name="neoOperator">@color/backlit_operator</item>
+        <item name="neoOperatorText">@color/backlit_operator_text</item>
+        <item name="neoAccent">@color/backlit_accent</item>
+        <item name="neoAccentText">@color/backlit_accent_text</item>
+        <item name="neoDisplay">@color/backlit_display</item>
+        <item name="neoDisplayText">@color/backlit_display_text</item>
+        <item name="neoDisplayShadow">@color/backlit_display_shadow</item>
+        <item name="neoDisplayFrame">@color/backlit_display_frame</item>
+        <item name="neoKeyShadow">@color/backlit_key_shadow</item>
+    </style>
+
+    <style name="Theme.Neo.Dialog" parent="@android:style/Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@drawable/dialog_background</item>
+        <item name="android:windowMinWidthMinor">88%</item>
+        <item name="android:fontFamily">@font/saira</item>
+    </style>
+
+    <style name="Theme.Neo.Sheet" parent="Theme.Neo.Dialog">
+        <item name="android:windowBackground">@drawable/sheet_background</item>
+    </style>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingBottom="28dp">
+
+    <TextView
+        android:id="@+id/neoads_action"
+        android:layout_width="match_parent"
+        android:layout_height="74dp"
+        android:background="@drawable/neoads_glossy_button"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:maxLines="1"
+        android:paddingHorizontal="20dp"
+        android:paddingBottom="6dp"
+        android:shadowColor="#0A5200"
+        android:shadowDy="4"
+        android:shadowRadius="1"
+        android:tag="pulse"
+        android:textColor="#FFFFFF"
+        android:textSize="23sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="42dp"
+        android:layout_marginEnd="14dp"
+        android:importantForAccessibility="no"
+        android:includeFontPadding="false"
+        android:tag="poke"
+        android:text="@string/neoads_hand"
+        android:textColor="#000000"
+        android:textSize="46dp" />
+</FrameLayout>

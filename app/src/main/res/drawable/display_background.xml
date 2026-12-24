@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="?attr/neoDisplayFrame" />
+            <corners android:radius="17dp" />
+        </shape>
+    </item>
+    <item android:bottom="7dp" android:left="7dp" android:right="7dp" android:top="7dp">
+        <shape>
+            <solid android:color="?attr/neoDisplayShadow" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item android:bottom="7dp" android:left="7dp" android:right="7dp" android:top="12dp">
+        <shape>
+            <solid android:color="?attr/neoDisplay" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</layer-list>
