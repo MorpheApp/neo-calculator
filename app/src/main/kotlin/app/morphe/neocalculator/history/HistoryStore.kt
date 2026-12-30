@@ -34,6 +34,8 @@ class HistoryStore(context: Context) {
         preferences.edit { putString(RESULTS, json.toString()) }
     }
 
+    fun clear() = preferences.edit { remove(RESULTS) }
+
     @PatchTarget
     fun trim(entries: MutableList<HistoryEntry>) {
         while (entries.size > LIMIT) entries.removeAt(entries.lastIndex)

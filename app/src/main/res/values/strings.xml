@@ -40,6 +40,8 @@
     <string name="ai_close">That did not help</string>
 
     <string name="history_note">History now keeps fewer results, for the same price.</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_cleared">History cleared. Our 1,482 partners still have a copy.</string>
     <string name="history_empty">No results yet. This space is available.</string>
     <string name="history_today">Today</string>
     <string name="history_yesterday">Yesterday</string>
@@ -281,7 +283,7 @@
     <string name="plan_family_text">For families of one who live at the same address, in the same chair.</string>
     <string name="plan_popular">Most popular with us</string>
     <string name="plan_price">$%s a month</string>
-    <string name="plans_note">Prices may change while you look at them.</string>
+    <string name="plans_note">Prices may change while you look at them, so screenshots are not allowed.</string>
     <string name="small_print">Small print</string>
     <string name="small_print_title">You found the small print</string>
     <string name="small_print_text">Every plan is a yearly plan that looks monthly. Leaving early costs half of the months you have left. Nobody has ever tapped this icon, so please act surprised later.</string>

@@ -5,6 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.view.ViewGroup
+import android.view.WindowManager
 import android.widget.TextView
 import androidx.annotation.StringRes
 import app.morphe.neocalculator.NeoActivity
@@ -20,6 +21,8 @@ class PlansActivity : NeoActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Prices go up while you look at them, so nobody should have a picture of the old ones.
+        window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
         setContentView(R.layout.activity_plans)
         fitSystemBars()
         showTopBar(R.string.settings_plans_title)
