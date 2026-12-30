@@ -15,6 +15,7 @@ import app.morphe.neocalculator.R
 import app.morphe.neocalculator.analytics.Analytics
 import app.morphe.neocalculator.annoyances.AnnoyanceMenuActivity
 import app.morphe.neocalculator.cancel.CancelDialog
+import app.morphe.neocalculator.edition.Edition
 import app.morphe.neocalculator.notifications.NotificationsActivity
 import app.morphe.neocalculator.plans.PlansActivity
 import app.morphe.neocalculator.plus.FreeVersionDialog
@@ -46,6 +47,7 @@ class SettingsScreen(private val activity: Activity) {
         activity.findViewById<View>(R.id.settings_cancel).setOnClickListener { CancelDialog(activity).show() }
         val version = activity.packageManager.getPackageInfo(activity.packageName, 0).versionName
         activity.findViewById<TextView>(R.id.settings_version).text = activity.getString(R.string.settings_version, version)
+        showEdition(Edition.load(activity))
         showChoices()
         loadBanners()
     }
@@ -53,6 +55,15 @@ class SettingsScreen(private val activity: Activity) {
     private fun loadBanners() {
         val list = activity.findViewById<ViewGroup>(R.id.settings_list)
         list.children.filterIsInstance<NeoBannerView>().forEach(NeoBannerView::loadAd)
+    }
+
+    private fun showEdition(edition: Edition) {
+        val texts = listOf(
+            if (edition.isTrial()) R.string.edition_trial else R.string.edition_full,
+            if (edition.isWaterproof()) R.string.edition_waterproof else R.string.edition_not_waterproof,
+            if (edition.isDishwasherSafe()) R.string.edition_dishwasher_safe else R.string.edition_not_dishwasher_safe,
+        )
+        activity.findViewById<TextView>(R.id.settings_edition).text = texts.joinToString(transform = activity::getString)
     }
 
     private fun showNeoPlus() {
