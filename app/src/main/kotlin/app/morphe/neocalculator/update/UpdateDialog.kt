@@ -4,6 +4,7 @@ import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.net.Uri
+import android.util.Log
 import app.morphe.neocalculator.R
 import app.morphe.neocalculator.popup.PopupDialog
 
@@ -22,7 +23,8 @@ class UpdateDialog(private val activity: Activity, newerVersion: String? = null)
     private fun openDownloads() {
         try {
             activity.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(DOWNLOADS)))
-        } catch (_: ActivityNotFoundException) {
+        } catch (e: ActivityNotFoundException) {
+            Log.w("UpdateDialog", "No browser to open the downloads", e)
         }
     }
 

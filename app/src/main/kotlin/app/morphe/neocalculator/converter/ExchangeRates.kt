@@ -1,6 +1,7 @@
 package app.morphe.neocalculator.converter
 
 import android.content.Context
+import android.util.Log
 import app.morphe.neocalculator.PatchTarget
 import org.json.JSONException
 import org.json.JSONObject
@@ -27,13 +28,18 @@ class ExchangeRates(private val context: Context) {
             } finally {
                 connection.disconnect()
             }
-        } catch (_: IOException) {
-            null
-        } catch (_: JSONException) {
-            null
-        } catch (_: DateTimeParseException) {
-            null
+        } catch (e: IOException) {
+            unavailable(e)
+        } catch (e: JSONException) {
+            unavailable(e)
+        } catch (e: DateTimeParseException) {
+            unavailable(e)
         }
+    }
+
+    private fun unavailable(cause: Exception): Rates? {
+        Log.w("ExchangeRates", "Could not download the exchange rates", cause)
+        return null
     }
 
     private fun parse(text: String): Rates {

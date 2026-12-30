@@ -12,6 +12,7 @@ import app.morphe.neocalculator.ai.AiDialog
 import app.morphe.neocalculator.analytics.Analytics
 import app.morphe.neocalculator.bet.Bet
 import app.morphe.neocalculator.bet.BetDialog
+import app.morphe.neocalculator.flags.FeatureFlags
 import app.morphe.neocalculator.history.HistoryEntry
 import app.morphe.neocalculator.history.HistoryStore
 import app.morphe.neocalculator.online.Connection
@@ -53,7 +54,7 @@ class CalculatorScreen(private val activity: Activity, state: Array<String>?) {
             sharer.onShareClick(calculator.summary)
         }
         showPercentLock()
-        showAiButton()
+        if (FeatureFlags(activity).isEnabled(FeatureFlags.AI_BUTTON, percentOfUsers = 100)) showAiButton()
         showCalculation()
         loadBanner()
         NeoPlusPromo(activity).show()

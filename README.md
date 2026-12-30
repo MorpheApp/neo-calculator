@@ -30,6 +30,8 @@ Everything that people write patches for, and a few things that nobody has dared
 - An AI that is always wrong
 - Fees for converting money, and a fee for adding the fee
 - The number 7, which is not available in your country
+- Prices that go up while you look at them, and that you cannot take a screenshot of
+- A button to clear your history, which has been rolling out to 0% of users since the first release
 
 ## Is any of it real?
 
@@ -67,6 +69,7 @@ Not everything is obfuscated the same, because it never is in real apps either:
 | `plus.NeoPlus` | Class keeps its name, its methods are renamed | By the class |
 | `calculator.Evaluator` | Class and `evaluate()` keep their name | By the class and method |
 | Activities and custom views | Class keeps its name, because Android needs it | By the class |
+| Feature flags | Only a number is left, the name is gone | By the number |
 | `neoads` | Public classes and methods keep their name, like in most ad libraries | By the class and method |
 
 The obfuscated names are different in each release. A patch must never use them.
@@ -84,7 +87,8 @@ will notice and complain about it. That is also something to patch.
 
 - The example patches depend on this code. After a change, build the app and check that all patches still work.
 - R8 merges small methods into the code that calls them. Add `@PatchTarget` to a method that a patch has to find.
-  The method then stays separate, but is still renamed.
+  The method then stays separate, but is still renamed. Some of these methods have no example patch. They are for the
+  practice tasks in the README of the template.
 - Names that are kept on purpose are in [proguard-rules.pro](app/proguard-rules.pro), with the reason for each.
 - Make changes on the `dev` branch and use [semantic commits](https://www.conventionalcommits.org).
   The version number and the changelog are updated when a release is made.

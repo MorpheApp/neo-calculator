@@ -32,6 +32,20 @@
             android:layout_height="wrap_content"
             android:textColor="?attr/neoTextSecondary"
             android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/history_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:gravity="center"
+            android:paddingHorizontal="8dp"
+            android:text="@string/history_clear"
+            android:textColor="?attr/neoText"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
     </LinearLayout>
 
     <LinearLayout
