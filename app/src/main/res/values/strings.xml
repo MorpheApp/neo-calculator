@@ -118,6 +118,16 @@
     <string name="settings_delete_title">Delete my account</string>
     <string name="settings_delete_text">Send us a fax between 10:00 and 10:15</string>
     <string name="settings_version">Version %s</string>
+    <string name="edition_trial">Trial version</string>
+    <string name="edition_full">Full version</string>
+    <string name="edition_waterproof">waterproof</string>
+    <string name="edition_not_waterproof">not waterproof</string>
+    <string name="edition_dishwasher_safe">dishwasher safe</string>
+    <string name="edition_not_dishwasher_safe">not dishwasher safe</string>
+    <string-array name="edition" translatable="false">
+        <item>trial</item>
+    </string-array>
+    <string name="trial_notice">Trial version, day 4,096 of 30</string>
     <string name="settings_team">Made with love by a team of 40, now 3</string>
     <string name="back">Back</string>
 

@@ -328,6 +328,10 @@
                             style="@style/CardText" />
 
                         <TextView
+                            android:id="@+id/settings_edition"
+                            style="@style/CardText" />
+
+                        <TextView
                             android:id="@+id/settings_team"
                             style="@style/CardText"
                             android:text="@string/settings_team" />
