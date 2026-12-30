@@ -1,6 +1,7 @@
 package app.morphe.neocalculator.update
 
 import android.content.Context
+import android.util.Log
 import androidx.core.content.edit
 import app.morphe.neocalculator.PatchTarget
 import org.json.JSONException
@@ -35,11 +36,16 @@ class UpdateCheck(context: Context) {
             } finally {
                 connection.disconnect()
             }
-        } catch (_: IOException) {
-            null
-        } catch (_: JSONException) {
-            null
+        } catch (e: IOException) {
+            unavailable(e)
+        } catch (e: JSONException) {
+            unavailable(e)
         }
+    }
+
+    private fun unavailable(cause: Exception): String? {
+        Log.w("UpdateCheck", "Could not check for a new release", cause)
+        return null
     }
 
     private companion object {
