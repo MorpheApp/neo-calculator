@@ -32,6 +32,7 @@ Everything that people write patches for, and a few things that nobody has dared
 - The number 7, which is not available in your country
 - Prices that go up while you look at them, and that you cannot take a screenshot of
 - A trial version, which is on day 4,096 of 30
+- A display that gets tired of calculating, until it fades and hangs crooked
 - A button to clear your history, which has been rolling out to 0% of users since the first release
 
 ## Is any of it real?
@@ -71,6 +72,7 @@ Not everything is obfuscated the same, because it never is in real apps either:
 | `calculator.Evaluator` | Class and `evaluate()` keep their name | By the class and method |
 | Activities and custom views | Class keeps its name, because Android needs it | By the class |
 | `edition.Edition` | Has three methods that are identical | By the code that calls the method |
+| `fatigue.Fatigue` | Has three methods that are identical, and one method calls all of them | By what the returned value is used for |
 | `history.HistoryEntry` | Has two fields of the same type, and no other code | By the code that uses the field |
 | Feature flags | Only a number is left, the name is gone | By the number |
 | `neoads` | Public classes and methods keep their name, like in most ad libraries | By the class and method |

@@ -13,6 +13,7 @@ import app.morphe.neocalculator.analytics.Analytics
 import app.morphe.neocalculator.bet.Bet
 import app.morphe.neocalculator.bet.BetDialog
 import app.morphe.neocalculator.edition.Edition
+import app.morphe.neocalculator.fatigue.Fatigue
 import app.morphe.neocalculator.flags.FeatureFlags
 import app.morphe.neocalculator.history.HistoryEntry
 import app.morphe.neocalculator.history.HistoryStore
@@ -121,6 +122,7 @@ class CalculatorScreen(private val activity: Activity, state: Array<String>?) {
     /** Returns false when the result came with its own popup. */
     private fun finish(): Boolean {
         if (!calculator.press(Calculator.EQUALS)) return false
+        Fatigue.onCalculation()
         showCalculation()
         analytics.log("calculation_finished")
         val question = calculator.question
@@ -136,7 +138,21 @@ class CalculatorScreen(private val activity: Activity, state: Array<String>?) {
 
     private fun showCalculation() {
         expression.text = calculator.expression
-        display.text = calculator.display
+        val number = calculator.display
+        display.text = number
+        showFatigue(isError = number == Evaluator.ERROR)
+    }
+
+    /** No matter how tired the display is, it always has the energy for an error. */
+    private fun showFatigue(isError: Boolean) {
+        val fatigue = Fatigue.current()
+        val opacity = if (isError) 1f else fatigue.opacity()
+        val size = if (isError) 1f else fatigue.size()
+        val tilt = if (isError) 0f else fatigue.tilt()
+        display.rotation = tilt
+        display.scaleX = size
+        display.scaleY = size
+        display.alpha = opacity
     }
 
     private fun showPercentLock() {

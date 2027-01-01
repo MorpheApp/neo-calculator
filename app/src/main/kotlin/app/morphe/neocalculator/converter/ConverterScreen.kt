@@ -13,6 +13,7 @@ import app.morphe.neocalculator.R
 import app.morphe.neocalculator.analytics.Analytics
 import app.morphe.neocalculator.calculator.NumberFormatter
 import app.morphe.neocalculator.facts.FactDialog
+import app.morphe.neocalculator.fatigue.Fatigue
 import java.math.BigDecimal
 import java.math.MathContext
 import java.time.format.DateTimeFormatter
@@ -51,6 +52,7 @@ class ConverterScreen(private val activity: Activity) {
     }
 
     fun onShown() {
+        activity.findViewById<View>(R.id.converter_result).alpha = Fatigue.current().opacity()
         if (downloadStarted) return
         downloadStarted = true
         thread {
